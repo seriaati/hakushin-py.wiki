@@ -2,6 +2,15 @@
 `HakushinAPI` is the main class that you use to interact with the hakush.in API.  
 The `HakushinAPI` class has the following parameters:
 
+## Game
+Changes the game of the API you are requesting to with this client.
+```py
+import hakushin
+
+async with hakushin.HakushinAPI(hakushin.Game.HSR) as api:
+    await api.fetch_light_cones()
+```
+
 ## Language
 Changes the language of contents returned by the wrapper, such as weapon names, light cone names, etc.  
 Defaults to English.
